@@ -193,3 +193,14 @@
           "arrival_time": "2027-02-06T22:10:00+00:00"
         },
         {
+          "leg_order": 3,
+          "flight_number": "CX252",
+          "origin": "LHR",
+          "destination": "TPE",
+          "departure_time": "2027-02-16T11:15:00+00:00",
+          "arrival_time": "2027-02-17T08:40:00+08:00"
+        }
+      ]
+    }
+  ]
+}
