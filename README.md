@@ -12,7 +12,7 @@ Instead of blindly trusting raw flight search outputs, this project enforces dom
 
 ## 🎯 Why This Project? (The QA Perspective)
 
-Searching for complex 4-leg itineraries (e.g., *Home → Hub 1 → Outer Destination → Hub 2 → Home*) often suffers from:
+Searching for complex outer-origin 4-leg itineraries (e.g., Outer Hub A → Home (Stopover) → Long-Haul Destination B → Home (Stopover) → Outer Hub A/C) often suffers from:
 1. **Combinatorial Explosion & Broken Chains:** Mismatched arrival and subsequent departure airports.
 2. **Chronological & Layover Traps:** Inverted timestamps, impossibly tight Minimum Connection Times (MCT), or unintended multi-day layovers.
 3. **Dirty API / Scraper Data:** Missing price fields, currency mismatches, or extreme outlier fares.
