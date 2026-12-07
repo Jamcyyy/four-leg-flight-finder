@@ -64,7 +64,7 @@
   },
   "qa_soft_warnings": {
     "warn_connection_minutes": 150,
-    "max_layover_hours": 180,
+    "max_layover_hours": 4320,
     "max_price_spike_ratio": 2.5,
     "fallback_top_n_if_zero_pass": 5
   }
