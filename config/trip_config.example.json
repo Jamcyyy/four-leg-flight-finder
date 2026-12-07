@@ -1,0 +1,71 @@
+{
+  "project_meta": {
+    "trip_name": "outer-origin-europe-4leg-2027",
+    "currency": "TWD",
+    "locale": "en-US"
+  },
+  "search_criteria": {
+    "passengers": {
+      "adults": 1,
+      "children": 0,
+      "infants": 0
+    },
+    "cabin_class": "economy",
+    "legs": [
+      {
+        "leg_order": 1,
+        "role": "outer_to_home",
+        "origin": ["HND", "NRT"],
+        "destination": ["TPE"],
+        "earliest_date": "2026-12-20",
+        "latest_date": "2027-01-15"
+      },
+      {
+        "leg_order": 2,
+        "role": "home_to_longhaul",
+        "origin": ["TPE"],
+        "destination": ["LHR", "CDG", "AMS", "FRA", "VIE"],
+        "earliest_date": "2027-02-05",
+        "latest_date": "2027-02-08"
+      },
+      {
+        "leg_order": 3,
+        "role": "longhaul_to_home",
+        "origin": ["LHR", "CDG", "AMS", "FRA", "VIE"],
+        "destination": ["TPE"],
+        "earliest_date": "2027-02-15",
+        "latest_date": "2027-02-19"
+      },
+      {
+        "leg_order": 4,
+        "role": "home_to_outer",
+        "origin": ["TPE"],
+        "destination": ["HND", "NRT", "KIX"],
+        "earliest_date": "2027-03-01",
+        "latest_date": "2027-05-31"
+      }
+    ],
+    "soft_preferences": {
+      "target_max_price": 45000,
+      "ideal_price": 38000,
+      "longhaul_stay_min_days": 6,
+      "longhaul_stay_max_days": 14,
+      "home_stopover_min_days": 1,
+      "allow_outer_open_jaw": true
+    }
+  },
+  "qa_hard_gates": {
+    "require_all_four_legs": true,
+    "enforce_airport_continuity": true,
+    "enforce_chronological_order": true,
+    "hard_min_connection_minutes": 60,
+    "min_valid_price": 5000,
+    "fail_on_missing_required_fields": true
+  },
+  "qa_soft_warnings": {
+    "warn_connection_minutes": 150,
+    "max_layover_hours": 36,
+    "max_price_spike_ratio": 2.5,
+    "fallback_top_n_if_zero_pass": 5
+  }
+}
