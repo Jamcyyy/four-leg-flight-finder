@@ -1,0 +1,195 @@
+{
+  "dataset_meta": {
+    "description": "Mock 4-leg outer-origin flight candidates covering PASS, WARNING, and FAIL edge cases",
+    "generated_at": "2026-12-07T16:00:00+08:00",
+    "currency": "TWD"
+  },
+  "candidates": [
+    {
+      "candidate_id": "CAND-001-PASS",
+      "scenario_note": "Ideal itinerary: HND -> TPE -> LHR -> TPE -> HND, within ideal price and stay constraints",
+      "airline_alliance": "Star Alliance",
+      "total_price": 36800,
+      "currency": "TWD",
+      "legs": [
+        {
+          "leg_order": 1,
+          "flight_number": "BR191",
+          "origin": "HND",
+          "destination": "TPE",
+          "departure_time": "2027-01-03T12:40:00+09:00",
+          "arrival_time": "2027-01-03T15:35:00+08:00"
+        },
+        {
+          "leg_order": 2,
+          "flight_number": "BR67",
+          "origin": "TPE",
+          "destination": "LHR",
+          "departure_time": "2027-02-06T08:40:00+08:00",
+          "arrival_time": "2027-02-06T19:15:00+00:00"
+        },
+        {
+          "leg_order": 3,
+          "flight_number": "BR68",
+          "origin": "LHR",
+          "destination": "TPE",
+          "departure_time": "2027-02-16T21:15:00+00:00",
+          "arrival_time": "2027-02-17T18:50:00+08:00"
+        },
+        {
+          "leg_order": 4,
+          "flight_number": "BR192",
+          "origin": "TPE",
+          "destination": "HND",
+          "departure_time": "2027-04-10T07:30:00+08:00",
+          "arrival_time": "2027-04-10T11:45:00+09:00"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-002-WARN-BUDGET",
+      "scenario_note": "Valid open-jaw (NRT -> TPE -> CDG -> TPE -> KIX), but price exceeds target_max_price (45000) -> Soft WARNING",
+      "airline_alliance": "SkyTeam",
+      "total_price": 46500,
+      "currency": "TWD",
+      "legs": [
+        {
+          "leg_order": 1,
+          "flight_number": "CI101",
+          "origin": "NRT",
+          "destination": "TPE",
+          "departure_time": "2027-01-10T14:35:00+09:00",
+          "arrival_time": "2027-01-10T17:45:00+08:00"
+        },
+        {
+          "leg_order": 2,
+          "flight_number": "AF557",
+          "origin": "TPE",
+          "destination": "CDG",
+          "departure_time": "2027-02-05T23:55:00+08:00",
+          "arrival_time": "2027-02-06T07:35:00+01:00"
+        },
+        {
+          "leg_order": 3,
+          "flight_number": "AF552",
+          "origin": "CDG",
+          "destination": "TPE",
+          "departure_time": "2027-02-15T13:30:00+01:00",
+          "arrival_time": "2027-02-16T09:10:00+08:00"
+        },
+        {
+          "leg_order": 4,
+          "flight_number": "CI156",
+          "origin": "TPE",
+          "destination": "KIX",
+          "departure_time": "2027-05-02T08:15:00+08:00",
+          "arrival_time": "2027-05-02T12:00:00+09:00"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-003-WARN-SHORT-STAY",
+      "scenario_note": "Valid itinerary, but long-haul stay in AMS is only 4 days (below min 6 days) -> Soft WARNING",
+      "airline_alliance": "SkyTeam",
+      "total_price": 39200,
+      "currency": "TWD",
+      "legs": [
+        {
+          "leg_order": 1,
+          "flight_number": "KL808",
+          "origin": "NRT",
+          "destination": "TPE",
+          "departure_time": "2026-12-28T11:20:00+09:00",
+          "arrival_time": "2026-12-28T14:30:00+08:00"
+        },
+        {
+          "leg_order": 2,
+          "flight_number": "KL808",
+          "origin": "TPE",
+          "destination": "AMS",
+          "departure_time": "2027-02-07T00:35:00+08:00",
+          "arrival_time": "2027-02-07T07:45:00+01:00"
+        },
+        {
+          "leg_order": 3,
+          "flight_number": "KL807",
+          "origin": "AMS",
+          "destination": "TPE",
+          "departure_time": "2027-02-11T20:40:00+01:00",
+          "arrival_time": "2027-02-12T15:55:00+08:00"
+        },
+        {
+          "leg_order": 4,
+          "flight_number": "CI100",
+          "origin": "TPE",
+          "destination": "NRT",
+          "departure_time": "2027-03-20T09:30:00+08:00",
+          "arrival_time": "2027-03-20T13:30:00+09:00"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-004-FAIL-BROKEN-CHAIN",
+      "scenario_note": "Leg 2 arrives in FRA, but Leg 3 departs from VIE (airport continuity broken) -> Hard FAIL",
+      "airline_alliance": "Star Alliance",
+      "total_price": 34500,
+      "currency": "TWD",
+      "legs": [
+        {
+          "leg_order": 1,
+          "flight_number": "NH851",
+          "origin": "HND",
+          "destination": "TPE",
+          "departure_time": "2027-01-05T09:40:00+09:00",
+          "arrival_time": "2027-01-05T12:40:00+08:00"
+        },
+        {
+          "leg_order": 2,
+          "flight_number": "BR65",
+          "origin": "TPE",
+          "destination": "FRA",
+          "departure_time": "2027-02-06T23:30:00+08:00",
+          "arrival_time": "2027-02-07T06:50:00+01:00"
+        },
+        {
+          "leg_order": 3,
+          "flight_number": "BR66",
+          "origin": "VIE",
+          "destination": "TPE",
+          "departure_time": "2027-02-17T11:30:00+01:00",
+          "arrival_time": "2027-02-18T06:15:00+08:00"
+        },
+        {
+          "leg_order": 4,
+          "flight_number": "NH852",
+          "origin": "TPE",
+          "destination": "HND",
+          "departure_time": "2027-04-15T13:35:00+08:00",
+          "arrival_time": "2027-04-15T17:45:00+09:00"
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-005-FAIL-DIRTY-PRICE",
+      "scenario_note": "Missing Leg 4 and corrupted price (0 TWD) from scraper -> Hard FAIL",
+      "airline_alliance": "OneWorld",
+      "total_price": 0,
+      "currency": "TWD",
+      "legs": [
+        {
+          "leg_order": 1,
+          "flight_number": "JL97",
+          "origin": "HND",
+          "destination": "TPE",
+          "departure_time": "2027-01-08T08:50:00+09:00",
+          "arrival_time": "2027-01-08T11:55:00+08:00"
+        },
+        {
+          "leg_order": 2,
+          "flight_number": "CX495",
+          "origin": "TPE",
+          "destination": "LHR",
+          "departure_time": "2027-02-06T13:20:00+08:00",
+          "arrival_time": "2027-02-06T22:10:00+00:00"
+        },
+        {
