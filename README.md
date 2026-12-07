@@ -23,6 +23,7 @@ Searching for complex 4-leg itineraries (e.g., *Home → Hub 1 → Outer Destina
 
 ## 🏗️ Project Architecture
 
+```text
 four-leg-flight-finder/
 ├── config/
 │   └── trip_config.example.json   # Declarative search criteria & QA rule thresholds
